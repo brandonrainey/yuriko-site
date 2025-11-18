@@ -30,7 +30,7 @@ const Header = () => {
           <div className="flex items-center space-x-1 sm:space-x-2">
             
             <div className="text-lg sm:text-2xl font-serif text-orange-500">
-             🌸 The Life of<span className="text-violet-400"> Yurichan</span>
+             🌸 The Life of<span className="text-violet-400"> Yuriko</span>
             </div>
           </div>
 
